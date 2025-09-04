@@ -1,0 +1,28 @@
+$black500: #333;
+$orange: rgb(255, 145, 0);
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: $black500;
+  color: white;
+  padding: 15px 30px;
+  h1 {
+    cursor: pointer;
+  }
+  div {
+    a {
+      color: white;
+      text-decoration: none;
+      cursor: pointer;
+      padding-left: 27px;
+    }
+    a:hover {
+      color: $orange;
+    }
+    a:active {
+      color: $orange;
+    }
+  }
+}
